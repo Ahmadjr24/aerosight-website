@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+.DS_Store
+*.local
+.env*.local
+npm-debug.log*
+tsconfig.tsbuildinfo
+desktop.ini
+aerosight-site.zip
+
+# Claude Code tooling — not part of the site
+.claude
+
+# Raw reference/source images kept locally, not shipped in the repo
+# (optimized copies actually used by the site live in public/images)
+/*.png
