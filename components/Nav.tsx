@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import { clsx } from "clsx";
 import { Container } from "@/components/ui/Container";
+import { assetPath } from "@/lib/asset";
 
 const links = [
   { href: "#solutions", label: "Solutions" },
@@ -36,7 +37,7 @@ export function Nav() {
           </span>
           <span className="relative h-4 w-[122px] sm:h-[18px] sm:w-[137px]">
             <Image
-              src="/images/logo-wordmark-light.png"
+              src={assetPath("/images/logo-wordmark-light.png")}
               alt="AeroSight"
               fill
               priority

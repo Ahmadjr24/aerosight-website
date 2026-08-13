@@ -7,6 +7,7 @@ import { Container } from "@/components/ui/Container";
 import { NetworkOverlay } from "@/components/hero/NetworkOverlay";
 import { ServiceRow } from "@/components/hero/ServiceRow";
 import { IconChevronDown } from "@/components/icons";
+import { assetPath } from "@/lib/asset";
 
 export function Hero() {
   const ref = useRef<HTMLDivElement>(null);
@@ -21,7 +22,7 @@ export function Hero() {
         {/* [PLACEHOLDER: replace with AeroSight-shot aerial/offshore wind farm photo or drone footage — currently a licensed-style stock aerial of an offshore turbine array at dusk] */}
         <motion.div style={{ y: bgY }} className="absolute inset-0 scale-110">
           <Image
-            src="/images/hero-offshore-windfarm.jpg"
+            src={assetPath("/images/hero-offshore-windfarm.jpg")}
             alt="Aerial view of an offshore wind farm at dusk, turbines rising from the sea"
             fill
             priority
