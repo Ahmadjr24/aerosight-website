@@ -35,14 +35,14 @@ export function Nav() {
           <span className="flex h-7 w-7 items-center justify-center rounded-[3px] border border-accent/50">
             <span className="h-2 w-2 rounded-full bg-accent shadow-[0_0_8px_2px_rgba(0,229,214,0.7)]" />
           </span>
-          <span className="relative h-4 w-[122px] sm:h-[18px] sm:w-[137px]">
+          <span className="relative h-6 w-[180px] sm:h-7 sm:w-[210px]">
             <Image
               src={assetPath("/images/logo-wordmark-light.png")}
               alt="AeroSight"
               fill
               priority
               className="object-contain object-left"
-              sizes="140px"
+              sizes="210px"
             />
           </span>
         </a>
@@ -63,7 +63,7 @@ export function Nav() {
           href="#contact"
           className="hidden items-center rounded-[2px] border border-accent/60 px-4 py-2 font-mono text-[13px] uppercase tracking-wider text-accent transition-colors hover:bg-accent/10 sm:flex"
         >
-          Request inspection
+          Let&rsquo;s talk
         </a>
       </Container>
     </header>

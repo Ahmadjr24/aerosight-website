@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { IconBlade, IconThermal, IconMapping, IconReport } from "@/components/icons";
 
 const services = [
-  { href: "#solutions-blade", label: "Blade Inspection", Icon: IconBlade },
+  { href: "#solutions-blade", label: "Inspection", Icon: IconBlade },
   { href: "#solutions-thermal", label: "Thermal Imaging", Icon: IconThermal },
   { href: "#solutions-mapping", label: "Mapping", Icon: IconMapping },
   { href: "#solutions-reporting", label: "Reporting", Icon: IconReport },

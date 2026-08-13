@@ -24,9 +24,9 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AeroSight — Drone-Based Inspection, Powered by AI",
+  title: "AeroSight | Drone Based Inspection, Powered by AI",
   description:
-    "Efficient, reliable, and accurate inspection solutions for wind, construction, and buildings. Danish drone-based inspection, powered by AI-assisted analysis.",
+    "Efficient, reliable, and accurate inspection solutions for industrial assets. Drone based inspection, powered by AI-assisted analysis.",
 };
 
 export default function RootLayout({

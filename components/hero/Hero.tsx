@@ -48,15 +48,6 @@ export function Hero() {
 
         <Container className="relative z-10 flex h-full min-h-[100dvh] flex-col justify-center pt-28 pb-24">
           <motion.div style={{ y: contentY, opacity: contentOpacity }} className="max-w-4xl">
-            <motion.p
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="eyebrow mb-6"
-            >
-              Danish Drone Inspection — AeroSight ApS
-            </motion.p>
-
             <motion.h1
               initial={{ opacity: 0, y: 22 }}
               animate={{ opacity: 1, y: 0 }}
@@ -73,8 +64,8 @@ export function Hero() {
               transition={{ duration: 0.7, delay: 0.4 }}
               className="mt-7 max-w-xl text-balance text-lg leading-relaxed text-paper-dim md:text-xl"
             >
-              Drone-based inspection for wind, construction, and buildings — captured in the
-              field, analyzed by AI, delivered as data you can act on.
+              Drone based inspection for assets, captured in the field, analyzed by AI, and
+              delivered as data you can act on.
             </motion.p>
 
             <motion.div
